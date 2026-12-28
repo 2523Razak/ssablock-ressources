@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "composants": [
+  {
+   "id": "dht11",
+   "version": "1.0.0",
+   "nom": "Capteur DHT11",
+   "description": "Température et humidité.",
+   "moteur": 1,
+   "chemin": "composants/dht11/1.0.0/paquet.json",
+   "sha256": "214822319ebb131324bb2d73be1d5d6a7fc02aa15c1244bb0048c37743248ff7",
+   "image": {
+    "chemin": "images/composants/dht11-1-0-0.png",
+    "sha256": "ab03353272068ad2c5f7f260c294d8ec8f7aaa3d1243011d57bbcfe3c88ee09f"
+   }
+  },
+  {
+   "id": "mpu6050",
+   "version": "1.0.0",
+   "nom": "Capteur MPU6050",
+   "description": "Accéléromètre et gyroscope.",
+   "moteur": 1,
+   "chemin": "composants/mpu6050/1.0.0/paquet.json",
+   "sha256": "607fce18d9859ed0ba20fadd3a78f4be902419dcd093b8870d4219e15687da51",
+   "image": {
+    "chemin": "images/composants/mpu6050-1-0-0.png",
+    "sha256": "10c1d8c7e83e8300c126af8eea7e760c89ee9a081b02ba052b1cd08fdbd79e9e"
+   }
+  }
+ ]
+}

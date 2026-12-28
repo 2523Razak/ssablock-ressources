@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "fiches": [
+    {
+      "id": "blockcauri",
+      "titre": "Les BlockCauri",
+      "texte": "Tu gagnes des BlockCauri en réussissant des défis. Chaque défi ne les donne qu'une fois. Ils serviront à débloquer des packs et n'ont aucune valeur en argent.",
+      "image": { "chemin": "images/blockcauri.webp", "sha256": "b049c8c0b96cfea6e82da3fb87443523c5092e7c5b4e788cef8b58f7eee177e9" }
+    },
+    {
+      "id": "led",
+      "titre": "La LED",
+      "texte": "Une LED est une diode qui produit de la lumière. Elle a un sens : la patte longue est le +, la patte courte le −. Il lui faut toujours une résistance pour limiter le courant."
+    }
+  ]
+}

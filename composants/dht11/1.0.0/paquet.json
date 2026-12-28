@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "moteur": 1,
+ "id": "dht11",
+ "version": "1.0.0",
+ "nom": "Capteur DHT11",
+ "categorie": "Capteurs",
+ "description": "Température et humidité.",
+ "dessin": {
+  "largeur": 60,
+  "hauteur": 90,
+  "image": "data:image/png;base64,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"
+ },
+ "broches": [
+  {
+   "id": "VCC",
+   "nom": "VCC",
+   "x": 20,
+   "y": 90,
+   "type": "alimentation"
+  },
+  {
+   "id": "DATA",
+   "nom": "DATA",
+   "x": 30,
+   "y": 90,
+   "type": "numerique"
+  },
+  {
+   "id": "GND",
+   "nom": "GND",
+   "x": 40,
+   "y": 90,
+   "type": "masse"
+  }
+ ],
+ "reglages": [
+  {
+   "id": "temperature",
+   "nom": "Température",
+   "unite": "°C",
+   "min": 0,
+   "max": 50,
+   "pas": 0.5,
+   "defaut": 25
+  },
+  {
+   "id": "humidite",
+   "nom": "Humidité",
+   "unite": "%",
+   "min": 20,
+   "max": 90,
+   "pas": 1,
+   "defaut": 60
+  }
+ ],
+ "simulation": {
+  "vcc": "VCC",
+  "gnd": "GND",
+  "resistance": 2000,
+  "tensionMin": 3,
+  "briques": [
+   {
+    "modele": "trameUnFil",
+    "broche": "DATA",
+    "declencheurBasUs": 15000,
+    "attenteUs": 30,
+    "reponseBasUs": 80,
+    "reponseHautUs": 80,
+    "bitBasUs": 50,
+    "zeroUs": 27,
+    "unUs": 70,
+    "octets": [
+     {
+      "reglage": "humidite",
+      "partie": "entier"
+     },
+     {
+      "constante": 0
+     },
+     {
+      "reglage": "temperature",
+      "partie": "entier"
+     },
+     {
+      "reglage": "temperature",
+      "partie": "dixieme"
+     }
+    ],
+    "controle": "somme"
+   }
+  ]
+ },
+ "code": {
+  "variable": "dht",
+  "bibliotheque": {
+   "fichier": "DHT.h",
+   "source": "/*!\n *  @file DHT.h\n *\n *  This is a library for DHT series of low cost temperature/humidity sensors.\n *\n *  You must have Adafruit Unified Sensor Library library installed to use this\n * class.\n *\n *  Adafruit invests time and resources providing this open source code,\n *  please support Adafruit andopen-source hardware by purchasing products\n *  from Adafruit!\n *\n *  Written by Adafruit Industries.\n *\n *  MIT license, all text above must be included in any redistribution\n */\n\n#ifndef DHT_H\n#define DHT_H\n\n#include \"Arduino.h\"\n\n/* Uncomment to enable printing out nice debug messages. */\n// #define DHT_DEBUG\n\n#define DEBUG_PRINTER                                    \\\n  Serial /**< Define where debug output will be printed. \\\n          */\n\n/* Setup debug printing macros. */\n#ifdef DHT_DEBUG\n#define DEBUG_PRINT(...) \\\n  { DEBUG_PRINTER.print(__VA_ARGS__); }\n#define DEBUG_PRINTLN(...) \\\n  { DEBUG_PRINTER.println(__VA_ARGS__); }\n#else\n#define DEBUG_PRINT(...) \\\n  {} /**< Debug Print Placeholder if Debug is disabled */\n#define DEBUG_PRINTLN(...) \\\n  {} /**< Debug Print Line Placeholder if Debug is disabled */\n#endif\n\n/* Define types of sensors. */\nstatic const uint8_t DHT11{11};  /**< DHT TYPE 11 */\nstatic const uint8_t DHT12{12};  /**< DHY TYPE 12 */\nstatic const uint8_t DHT21{21};  /**< DHT TYPE 21 */\nstatic const uint8_t DHT22{22};  /**< DHT TYPE 22 */\nstatic const uint8_t AM2301{21}; /**< AM2301 */\n\n#if defined(TARGET_NAME) && (TARGET_NAME == ARDUINO_NANO33BLE)\n#ifndef microsecondsToClockCycles\n/*!\n * As of 7 Sep 2020 the Arduino Nano 33 BLE boards do not have\n * microsecondsToClockCycles defined.\n */\n#define microsecondsToClockCycles(a) ((a) * (SystemCoreClock / 1000000L))\n#endif\n#endif\n\n/*!\n *  @brief  Class that stores state and functions for DHT\n */\nclass DHT {\n public:\n  DHT(uint8_t pin, uint8_t type, uint8_t count = 6);\n  void begin(uint8_t usec = 55);\n  float readTemperature(bool S = false, bool force = false);\n  float convertCtoF(float);\n  float convertFtoC(float);\n  float computeHeatIndex(bool isFahrenheit = true);\n  float computeHeatIndex(float temperature, float percentHumidity,\n                         bool isFahrenheit = true);\n  float readHumidity(bool force = false);\n  bool read(bool force = false);\n\n private:\n  uint8_t data[5];\n  uint8_t _pin, _type;\n#ifdef __AVR\n  // Use direct GPIO access on an 8-bit AVR so keep track of the port and\n  // bitmask for the digital pin connected to the DHT.  Other platforms will use\n  // digitalRead.\n  uint8_t _bit, _port;\n#endif\n  uint32_t _lastreadtime, _maxcycles;\n  bool _lastresult;\n  uint8_t pullTime; // Time (in usec) to pull up data line before reading\n\n  uint32_t expectPulse(bool level);\n};\n\n/*!\n *  @brief  Class that defines Interrupt Lock Avaiability\n */\nclass InterruptLock {\n public:\n  InterruptLock() {\n#if !defined(ARDUINO_ARCH_NRF52)\n    noInterrupts();\n#endif\n  }\n  ~InterruptLock() {\n#if !defined(ARDUINO_ARCH_NRF52)\n    interrupts();\n#endif\n  }\n};\n\n#endif\n\n/*!\n *  @file DHT.cpp\n *\n *  @mainpage DHT series of low cost temperature/humidity sensors.\n *\n *  @section intro_sec Introduction\n *\n *  This is a library for DHT series of low cost temperature/humidity sensors.\n *\n *  You must have Adafruit Unified Sensor Library library installed to use this\n * class.\n *\n *  Adafruit invests time and resources providing this open source code,\n *  please support Adafruit andopen-source hardware by purchasing products\n *  from Adafruit!\n *\n *  @section author Author\n *\n *  Written by Adafruit Industries.\n *\n *  @section license License\n *\n *  MIT license, all text above must be included in any redistribution\n */\n\n\n\n#define MIN_INTERVAL 2000 /**< min interval value */\n#define TIMEOUT                                      \\\n  UINT32_MAX /**< Used programmatically for timeout. \\\n                   Not a timeout duration. Type: uint32_t. */\n\n/*!\n *  @brief  Instantiates a new DHT class\n *  @param  pin\n *          pin number that sensor is connected\n *  @param  type\n *          type of sensor\n *  @param  count\n *          number of sensors\n */\nDHT::DHT(uint8_t pin, uint8_t type, uint8_t count) {\n  (void)count; // Workaround to avoid compiler warning.\n  _pin = pin;\n  _type = type;\n#ifdef __AVR\n  _bit = digitalPinToBitMask(pin);\n  _port = digitalPinToPort(pin);\n#endif\n  _maxcycles =\n      microsecondsToClockCycles(1000); // 1 millisecond timeout for\n                                       // reading pulses from DHT sensor.\n  // Note that count is now ignored as the DHT reading algorithm adjusts itself\n  // based on the speed of the processor.\n}\n\n/*!\n *  @brief  Setup sensor pins and set pull timings\n *  @param  usec\n *          Optionally pass pull-up time (in microseconds) before DHT reading\n *starts. Default is 55 (see function declaration in DHT.h).\n */\nvoid DHT::begin(uint8_t usec) {\n  // set up the pins!\n  pinMode(_pin, INPUT_PULLUP);\n  // Using this value makes sure that millis() - lastreadtime will be\n  // >= MIN_INTERVAL right away. Note that this assignment wraps around,\n  // but so will the subtraction.\n  _lastreadtime = millis() - MIN_INTERVAL;\n  DEBUG_PRINT(\"DHT max clock cycles: \");\n  DEBUG_PRINTLN(_maxcycles, DEC);\n  pullTime = usec;\n}\n\n/*!\n *  @brief  Read temperature\n *  @param  S\n *          Scale. Boolean value:\n *\t\t\t\t\t- true = Fahrenheit\n *\t\t\t\t\t- false = Celcius\n *  @param  force\n *          true if in force mode\n *\t@return Temperature value in selected scale\n */\nfloat DHT::readTemperature(bool S, bool force) {\n  float f = NAN;\n\n  if (read(force)) {\n    switch (_type) {\n      case DHT11:\n        f = data[2];\n        if (data[3] & 0x80) {\n          f = -1 - f;\n        }\n        f += (data[3] & 0x0f) * 0.1;\n        if (S) {\n          f = convertCtoF(f);\n        }\n        break;\n      case DHT12:\n        f = data[2];\n        f += (data[3] & 0x0f) * 0.1;\n        if (data[2] & 0x80) {\n          f *= -1;\n        }\n        if (S) {\n          f = convertCtoF(f);\n        }\n        break;\n      case DHT22:\n      case DHT21:\n        f = ((word)(data[2] & 0x7F)) << 8 | data[3];\n        f *= 0.1;\n        if (data[2] & 0x80) {\n          f *= -1;\n        }\n        if (S) {\n          f = convertCtoF(f);\n        }\n        break;\n    }\n  }\n  return f;\n}\n\n/*!\n *  @brief  Converts Celcius to Fahrenheit\n *  @param  c\n *\t\t\t\t\tvalue in Celcius\n *\t@return float value in Fahrenheit\n */\nfloat DHT::convertCtoF(float c) {\n  return c * 1.8 + 32;\n}\n\n/*!\n *  @brief  Converts Fahrenheit to Celcius\n *  @param  f\n *\t\t\t\t\tvalue in Fahrenheit\n *\t@return float value in Celcius\n */\nfloat DHT::convertFtoC(float f) {\n  return (f - 32) * 0.55555;\n}\n\n/*!\n *  @brief  Read Humidity\n *  @param  force\n *\t\t\t\t\tforce read mode\n *\t@return float value - humidity in percent\n */\nfloat DHT::readHumidity(bool force) {\n  float f = NAN;\n  if (read(force)) {\n    switch (_type) {\n      case DHT11:\n      case DHT12:\n        f = data[0] + data[1] * 0.1;\n        break;\n      case DHT22:\n      case DHT21:\n        f = ((word)data[0]) << 8 | data[1];\n        f *= 0.1;\n        break;\n    }\n  }\n  return f;\n}\n\n/*!\n *  @brief  Compute Heat Index\n *          Simplified version that reads temp and humidity from sensor\n *  @param  isFahrenheit\n * \t\t\t\t\ttrue if fahrenheit, false if celcius\n *(default true)\n *\t@return float heat index\n */\nfloat DHT::computeHeatIndex(bool isFahrenheit) {\n  float hi = computeHeatIndex(readTemperature(isFahrenheit), readHumidity(),\n                              isFahrenheit);\n  return hi;\n}\n\n/*!\n *  @brief  Compute Heat Index\n *  \t\t\t\tUsing both Rothfusz and Steadman's equations\n *\t\t\t\t\t(http://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml)\n *  @param  temperature\n *          temperature in selected scale\n *  @param  percentHumidity\n *          humidity in percent\n *  @param  isFahrenheit\n * \t\t\t\t\ttrue if fahrenheit, false if celcius\n *\t@return float heat index\n */\nfloat DHT::computeHeatIndex(float temperature, float percentHumidity,\n                            bool isFahrenheit) {\n  float hi;\n\n  if (!isFahrenheit)\n    temperature = convertCtoF(temperature);\n\n  hi = 0.5 * (temperature + 61.0 + ((temperature - 68.0) * 1.2) +\n              (percentHumidity * 0.094));\n\n  if (hi > 79) {\n    hi = -42.379 + 2.04901523 * temperature + 10.14333127 * percentHumidity +\n         -0.22475541 * temperature * percentHumidity +\n         -0.00683783 * pow(temperature, 2) +\n         -0.05481717 * pow(percentHumidity, 2) +\n         0.00122874 * pow(temperature, 2) * percentHumidity +\n         0.00085282 * temperature * pow(percentHumidity, 2) +\n         -0.00000199 * pow(temperature, 2) * pow(percentHumidity, 2);\n\n    if ((percentHumidity < 13) && (temperature >= 80.0) &&\n        (temperature <= 112.0))\n      hi -= ((13.0 - percentHumidity) * 0.25) *\n            sqrt((17.0 - abs(temperature - 95.0)) * 0.05882);\n\n    else if ((percentHumidity > 85.0) && (temperature >= 80.0) &&\n             (temperature <= 87.0))\n      hi += ((percentHumidity - 85.0) * 0.1) * ((87.0 - temperature) * 0.2);\n  }\n\n  return isFahrenheit ? hi : convertFtoC(hi);\n}\n\n/*!\n *  @brief  Read value from sensor or return last one from less than two\n *seconds.\n *  @param  force\n *          true if using force mode\n *\t@return float value\n */\nbool DHT::read(bool force) {\n  // Check if sensor was read less than two seconds ago and return early\n  // to use last reading.\n  uint32_t currenttime = millis();\n  if (!force && ((currenttime - _lastreadtime) < MIN_INTERVAL)) {\n    return _lastresult; // return last correct measurement\n  }\n  _lastreadtime = currenttime;\n\n  // Reset 40 bits of received data to zero.\n  data[0] = data[1] = data[2] = data[3] = data[4] = 0;\n\n#if defined(ESP8266)\n  yield(); // Handle WiFi / reset software watchdog\n#endif\n\n  // Send start signal.  See DHT datasheet for full signal diagram:\n  //   http://www.adafruit.com/datasheets/Digital%20humidity%20and%20temperature%20sensor%20AM2302.pdf\n\n  // Go into high impedence state to let pull-up raise data line level and\n  // start the reading process.\n  pinMode(_pin, INPUT_PULLUP);\n  delay(1);\n\n  // First set data line low for a period according to sensor type\n  pinMode(_pin, OUTPUT);\n  digitalWrite(_pin, LOW);\n  switch (_type) {\n    case DHT22:\n    case DHT21:\n      delayMicroseconds(1100); // data sheet says \"at least 1ms\"\n      break;\n    case DHT11:\n    default:\n      delay(20); // data sheet says at least 18ms, 20ms just to be safe\n      break;\n  }\n\n  uint32_t cycles[80];\n  {\n    // End the start signal by setting data line high for 40 microseconds.\n    pinMode(_pin, INPUT_PULLUP);\n\n    // Delay a moment to let sensor pull data line low.\n    delayMicroseconds(pullTime);\n\n    // Now start reading the data line to get the value from the DHT sensor.\n\n    // Turn off interrupts temporarily because the next sections\n    // are timing critical and we don't want any interruptions.\n    InterruptLock lock;\n\n    // First expect a low signal for ~80 microseconds followed by a high signal\n    // for ~80 microseconds again.\n    if (expectPulse(LOW) == TIMEOUT) {\n      DEBUG_PRINTLN(F(\"DHT timeout waiting for start signal low pulse.\"));\n      _lastresult = false;\n      return _lastresult;\n    }\n    if (expectPulse(HIGH) == TIMEOUT) {\n      DEBUG_PRINTLN(F(\"DHT timeout waiting for start signal high pulse.\"));\n      _lastresult = false;\n      return _lastresult;\n    }\n\n    // Now read the 40 bits sent by the sensor.  Each bit is sent as a 50\n    // microsecond low pulse followed by a variable length high pulse.  If the\n    // high pulse is ~28 microseconds then it's a 0 and if it's ~70 microseconds\n    // then it's a 1.  We measure the cycle count of the initial 50us low pulse\n    // and use that to compare to the cycle count of the high pulse to determine\n    // if the bit is a 0 (high state cycle count < low state cycle count), or a\n    // 1 (high state cycle count > low state cycle count). Note that for speed\n    // all the pulses are read into a array and then examined in a later step.\n    for (int i = 0; i < 80; i += 2) {\n      cycles[i] = expectPulse(LOW);\n      cycles[i + 1] = expectPulse(HIGH);\n    }\n  } // Timing critical code is now complete.\n\n  // Inspect pulses and determine which ones are 0 (high state cycle count < low\n  // state cycle count), or 1 (high state cycle count > low state cycle count).\n  for (int i = 0; i < 40; ++i) {\n    uint32_t lowCycles = cycles[2 * i];\n    uint32_t highCycles = cycles[2 * i + 1];\n    if ((lowCycles == TIMEOUT) || (highCycles == TIMEOUT)) {\n      DEBUG_PRINTLN(F(\"DHT timeout waiting for pulse.\"));\n      _lastresult = false;\n      return _lastresult;\n    }\n    data[i / 8] <<= 1;\n    // Now compare the low and high cycle times to see if the bit is a 0 or 1.\n    if (highCycles > lowCycles) {\n      // High cycles are greater than 50us low cycle count, must be a 1.\n      data[i / 8] |= 1;\n    }\n    // Else high cycles are less than (or equal to, a weird case) the 50us low\n    // cycle count so this must be a zero.  Nothing needs to be changed in the\n    // stored data.\n  }\n\n  DEBUG_PRINTLN(F(\"Received from DHT:\"));\n  DEBUG_PRINT(data[0], HEX);\n  DEBUG_PRINT(F(\", \"));\n  DEBUG_PRINT(data[1], HEX);\n  DEBUG_PRINT(F(\", \"));\n  DEBUG_PRINT(data[2], HEX);\n  DEBUG_PRINT(F(\", \"));\n  DEBUG_PRINT(data[3], HEX);\n  DEBUG_PRINT(F(\", \"));\n  DEBUG_PRINT(data[4], HEX);\n  DEBUG_PRINT(F(\" =? \"));\n  DEBUG_PRINTLN((data[0] + data[1] + data[2] + data[3]) & 0xFF, HEX);\n\n  // Check we read 40 bits and that the checksum matches.\n  if (data[4] == ((data[0] + data[1] + data[2] + data[3]) & 0xFF)) {\n    _lastresult = true;\n    return _lastresult;\n  } else {\n    DEBUG_PRINTLN(F(\"DHT checksum failure!\"));\n    _lastresult = false;\n    return _lastresult;\n  }\n}\n\n// Expect the signal line to be at the specified level for a period of time and\n// return a count of loop cycles spent at that level (this cycle count can be\n// used to compare the relative time of two pulses).  If more than a millisecond\n// ellapses without the level changing then the call fails with a 0 response.\n// This is adapted from Arduino's pulseInLong function (which is only available\n// in the very latest IDE versions):\n//   https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/cores/arduino/wiring_pulse.c\nuint32_t DHT::expectPulse(bool level) {\n// F_CPU is not be known at compile time on platforms such as STM32F103.\n// The preprocessor seems to evaluate it to zero in that case.\n#if (F_CPU > 16000000L) || (F_CPU == 0L)\n  uint32_t count = 0;\n#else\n  uint16_t count = 0; // To work fast enough on slower AVR boards\n#endif\n// On AVR platforms use direct GPIO port access as it's much faster and better\n// for catching pulses that are 10's of microseconds in length:\n#ifdef __AVR\n  uint8_t portState = level ? _bit : 0;\n  while ((*portInputRegister(_port) & _bit) == portState) {\n    if (count++ >= _maxcycles) {\n      return TIMEOUT; // Exceeded timeout, fail.\n    }\n  }\n// Otherwise fall back to using digitalRead (this seems to be necessary on\n// ESP8266 right now, perhaps bugs in direct port access functions?).\n#else\n  while (digitalRead(_pin) == level) {\n    if (count++ >= _maxcycles) {\n      return TIMEOUT; // Exceeded timeout, fail.\n    }\n  }\n#endif\n\n  return count;\n}\n"
+  },
+  "aInstaller": "DHT sensor library (Adafruit) et Adafruit Unified Sensor : Outils → Gérer les bibliothèques.",
+  "global": "DHT {nom}({DATA}, DHT11);",
+  "setup": "{nom}.begin();"
+ },
+ "blocs": [
+  {
+   "id": "initialiser",
+   "libelle": "initialiser %1",
+   "type": "instruction",
+   "code": "{nom}.begin();",
+   "initialise": true
+  },
+  {
+   "id": "temperature",
+   "libelle": "température de %1 (°C)",
+   "type": "nombre",
+   "code": "{nom}.readTemperature()",
+   "absent": "0"
+  },
+  {
+   "id": "humidite",
+   "libelle": "humidité de %1 (%)",
+   "type": "nombre",
+   "code": "{nom}.readHumidity()",
+   "absent": "0"
+  },
+  {
+   "id": "valide",
+   "libelle": "lecture de %1 valide ?",
+   "type": "vraifaux",
+   "code": "(!isnan({nom}.readTemperature()) && !isnan({nom}.readHumidity()))",
+   "absent": "false"
+  }
+ ],
+ "documentation": "Capteur de température (0 à 50 °C) et d'humidité (20 à 90 %). Relie VCC au 5V, GND à GND et DATA à une broche numérique. Attends au moins 2 secondes entre deux lectures.",
+ "licences": [
+  {
+   "nom": "DHT sensor library (Adafruit)",
+   "licence": "MIT",
+   "texte": "Copyright (c) 2020 Adafruit Industries\n\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\nIN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,\nDAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR\nOTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE\nOR OTHER DEALINGS IN THE SOFTWARE."
+  }
+ ]
+}

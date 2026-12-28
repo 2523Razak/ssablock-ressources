@@ -1,0 +1,282 @@
+{
+ "format": 1,
+ "moteur": 1,
+ "id": "mpu6050",
+ "version": "1.0.0",
+ "nom": "Capteur MPU6050",
+ "categorie": "Capteurs",
+ "description": "Accéléromètre et gyroscope.",
+ "dessin": {
+  "largeur": 100,
+  "hauteur": 90,
+  "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAFoCAYAAAB5fq24AAAviklEQVR42u3dd0AUV+IH8O/SYem9NxtgV0DAjrHFEo0ao9HEGMvloiY5zXlJLj817XKJueQ0zVRzMRpjjMYGRMWGoqioiIhI7713WPj9oa4MC7i0ZZf9fv5iZmeXt/N233fnvZk3ABERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERF1FZEyFMJy/PpGVgURUfvkn/lYpJYBwtAgIlLtMBExOIiIGCQdocHwICLqPRTZzoqU4Q2JXX1Y60RE7VSRfLlHj0ZEPRUeDA0iou4Pk+4MEY2eeKMMDyIi1W9XNRR99MHwICJSXIh055iIBsODiIghotRdWAwPIqLe1d5qKOLog+FBRNSzIdIdRyEa3M1ERMQAISIi1Q0Qdl8REUEturF4BEJERAwQIiJigBAREQOEiIgYIERERAwQIiLqDK3e/gYjNqQ+chvfrc78JBAR2xcGiHyV2tr2DBMiYvuihgHS3opt6zUYJETE9kUNAqQrKpZB0rbDm6dgsKuZzPrAfxxDYnZZi88ZM9AGu16bILM+6Eo6XvzsvFyv/0BFdT3ySqpxM7kQhy6l4sS1DDQ2tl3Gszez8ezHZ2Rea3gfCxx46zHBuuc+PoszN7Na/f9iPS0sHOeOScPs0dfeGOaGuiitrEVWURWuJxTgSEQaIu7koaGx5Qt9DXS1sDSwL6aMdICbjRGM9LVRUFaDm0mFOBiegqOX01p83qrpHnhj4VC56ujK3XzMf+9kq493tAwMDrYvvTZAuqNym78+Q6R1iyf0wbu/XG/1sa4i1tOCWM8QrjaGmDXKGRdjc7F6+3mUVNR2+3ucOMQOH63whaWxnmC9hbEeLIz1MMjFDEsC+2LJR6cRditH5vlezqb4/tVxsDXTF6y3NdOHrZkDJo9wwKJbOVi9PQwV1fXd8h6UoQxsX3pf+6LBylWe/6OK5o1xg46W7MfI0lgPU0Y4dNv/9fOwxo61o7v9/U0b6YhvXh4rEx7ysjM3wO6NE2Ua7paO1r55eQxE3XD3amUoA9uX3tm+aLFyeSTSGWaGOpju7YQ/LqYI1j81zg1amh3/fdK0+8lAVwsj+lrg/WXecLYyFIRIgKcNLtzO6Zb3Zm9hgI9W+EJLUyToJtp26BauxRegXtIAR0sxvJzNMMPXCfUS2e6rLUtGwFSsI12OzyzF2i/DkZhdhknD7PHJqlHQ1dYEAAR42mDBGDf8ei6p1TJN2HgUyTnl7XofXV0GhgfbF5U+AumpxOaRSMuemSjsqhKJgEXju677qrKmHmG3cvDGziuyRyKeVt32vv46wxNG+trS5Qu3c/D0B6E4ezMbZVV1qKqV4G5mKf64mIJV28JwMTZX8HwHCzEmDxcehb3x4xXcTitGTZ0Exy6nYeeJu4LHl0/p36XvQRnKwPal97YvGqxchkhHRCUVSv/2HWCFPnbG0uWxg2zhZCWWLt9osm1nxKaVyKwzN9TtlvenraWBJ0e7Cta9u+d6i0cZrZk60kHQHVRaWYfLcXmCbU5eyxQseziZwsXasMvehzKUge1L721ftFi57M7qiNAbmbA21Zf2qy+e4I539twbTH+myeB5VFIhbiUXYaibeaf/p4eTicy6wvKabnl/g13NYKD78OuRX1oNYwMdfLNuDEb2s4SxgTaKK2pxLaEAu0ITWjyDa1Czs8oSs0plzhyLzypt8X+n5LbcTfX1ujGwNzeAno4mSipqEZteghPXMvHrucQWB7+7owwMD7YvanMlOgAMmPifVh+7c+pvPJzoAElDI/aeTcTLTwwEcG8w/cPfbsJErINJwx52mew+nYAhrp0LD30dTYzoa4n3nvOWeezi7bzu+cw4CMPKVKyDX/4xEc1PFJg83AGThztgz5lEvLHzsqBxdrQUC7YvKJMNu6LyGjQ0NkKjyWGCg4W41XL1b1IuC2M9jPbSw2gvG6yY1h+rt51HdEqRYPvuKAOxfVG5AOnIr4O2Krb5Nu2taB6FAL+cScSaWV7Q1BDBVKyDx30c4Wgplg46l1fV4dDF1A4FyLjBtkjeubDtOriT120D6KbNusYedULAovHuSM+vwOeHY6TrjJuMnwBAdZ1E5nmNjUBdfYN0EBsAjAy00ZGxjv9tGI+p/wxGXkl1j5RB3Y4+2L704skU5anczmxPQFZhJU5HZTUZTO+Lp8e7S5cPhqegsqZ7rim4HJeP1dvDuu296WrLfjWqaiVY88UFDPzLfkx5Mxg3EgtlBt2bdns119rZsaI2zputqq3H4UupePXri5j2VggGv/g7hq85gKVbzwjGoQDA3EgXL87wbPN9daQMxPZFpQOkvb8OOlpZ7X0eB9TvdVE94N3PUtD18fOphC77P1W1EqTmleNIRBr+sv08nvrXSRSV1zb7Jd3x2z03Qvjc8hbGE/acTsCRiDRUVNcjLqMEb/x4ReZix5F9LaXLpVV1zUJJU/YLKBJBu9nRTVnlw+f9dDIea78Mx4ELKYhNK0ZZVR2KymtxLjobiz88jYyCCsFzJw2zFyx3RRl49MH2BeoyBtLZpB8w8T8cF2mHUzeykFVYCTtzA8H66wkFuJ1WjK64DkRe1bUSmTOpWqLTwtFFZbPAyC6qktnmVrPxhdupxaiXNAquE7FpcrFeen4FfPtbCcZMINNVpiNz4V7zUGhNeVUdQq9nYemkvmjalSUSQToW091l4JGHercvGqxcdmd1RkNjI345kyiz/ufTCQovS15pNZpfgd0SB3PZAeKCUuHgcnRyYYtjBY8OsfomryEMHHc7I5mGuq+9scxr3Gz2vPYeSwnfR0+UgeGhLu2LBk+tA68L6aS9ZxMhaXjYcJVV1eHIJcXvl+sJBYJlVxtDuNkayWwX2Kybp7iiFsm5wgkhk3PKEZ9Z2uYpsZ7OpoKjDwCIy3j4nJCrwgkfjfS14TtAeOFj84v8YtOK5T591khfG4HD7ATrUvMqBP+zu8sAnrqr1uXT4K8DHoV0VnZRFUKvP7wY7ffzyaiqlSi8HEcvp6Fe0iBY990rY+HnYQ2xnhacrMT4+/whmOHjJNjmj/CUFo8ufjwpvEJ70YQ+mOHjBLGeFvrZG+O9Z0cKG970EsRllAi6gY5fyxBs8/5z3vB0MoWutiZm+Djh2SbdTwDww/GH/9PF2hDB707D6wuHYvxgO7jbGkGspwVTsQ7GDrTFz3+fIHO67dGINJmuqM6Ugdi+QN2vA6Hut3JbWI+XIbOgEl8H3cFfZz48E8nd1kjm+o2m8kur8fmR2y0+9nNoAub4u0gHxvV1NPH5SwEtblsvacSmXVdl1m/+ORK+A6ykc1H1sTNG0DtTW3yN8Nu5+PVcomBKGA9HE3g4mmD1dI9Hvv/UvHLsCIrt0jIQ8Z7opDa27r+J70LuyLVtck45ln50BrnFVWhtfOf5/5xFRFzbFytWVNdjzRcXcCk2r8VQe+bD0y0Oyjd1PiYHK/57Dh09kex6QgEWfXAa5VV1PVYGAu+JTgQVH9R/Z891/HouCQvHucO7nyWcrQ1hqKeN2noJisprEJ1chOPXMnH4Uipq6truaiutrMPCf4Vi1ihnzPF3wSAXM5gb6aKqVoLknHKcuZmF/52MbzWEgHtnb016/RiWBvbF1JGOcLM1gqGeFgrLahCVXIQD55NbvJlTck45prwZjABPa/h7WsPF2hDmRrowN9JFbX0D8kqqEZVUiCMRaTgemdHqzaw6UwYidOC6og6zHL9e8CkWu/pAEYNI3dGnKO/pdpzmnQi9ehBdlduXiuTLguX8Mx+L2IVFRETgGAgRETFAekpXX93Jq9GJiO2LigeIso8vcPyDSHWxfeERSJenOo8+iIjtixqOgXS2chgeRMT2pRcFSHsP4zpaSe19HruviKB23VhsX9TgLKz2VhaPPIiI7Qt614WE6IKZKbvjnsU8+iACZ+ZVgfalOy8k1OKvBSIiti/o7V1YyvKrn0cfROApvWxfVG8MpKd3LsODiCHC9kWFB9F7aiczPIgYImxfesFZWIre2QwPIoYI25dedBqvonY6w4OIIcL2pRdeB9LdO5/hQcQQYfuC3nsa74NK6Oh53AwOImL7oubXgXRFRTM4iIjtixpfSNi0kuSpbIZG96sI3sCdoGDiaVu5E9i+gFOZEIODGCTEe6ITw4NYDwROZULERov1QQwQIjZWrBciBggRETFAiL9yifVDDBAiImKAEBERA4S7gIiIGCBERMQAISIicC4sInkdDz0js25y4HjuGCIegRC1LzzaWk9EDBCiR4YEQ4SIAULU4XBgiBAxQIg6HAoMESIGCBERMUCIiIgBQkRExAAhIiIGCPVa7b1IkBcVEjFAiNodCgwPIgYIUbvDgeFBxAAhandIMDyIwMkUidhNRcQjECIiYoAQERExQIiIiAFCREQMECIiYoAQERExQIiICLwOhNTCr/t+g9fAgTLrZ854HMlJSS0+x9/fH998973M+uN//olXX3lZrtd/oLKyEvn5+bgVHY2gY8dw6lQoGhsb23yN82FhWL1qpcxrDR06FD/v+UWw7i+rViEs7BwrmngEQqQoCxY81fpjCxd22f8xMDCAs7Mzpj/+OLZ99hm+/2EnjI2NWQHEACFSVU/MmQMdHR2Z9RYWFggMnNRt/9fH1xf/3badFUAMECJVZWpqislTpsisf3LePGhpdbyn9nxYGAZ5eWKQlyd8Ro7AyheWIz0tTSZERo3yYyUQA4RIVS14SthVJRKJMH/+gi57/aqqKoSHh2PL5k0tHokQMUCIVMit6Gjp397e3nBzd5cuB4weDQdHR+lydPTNLvmfcXFxMuvMzExZGcQAIVIlZ86cRm5OTouD6U81OSK5FR2NmJiYLvmf/fv3l1lXVFTMyiAGCJEqkUgasH//fjQdTNfV1YWVlRUmTJwoXf/rr3s7/b/09PTg5+eH/9u8WeaxyxERrAwCrwMhUjH7f9uH1atXQ0NTEyYmJpg8ZSocHBygqakJACgvL8exo0cxcNCgdr/26DFjEB1zu81trly5gkuXLrIiiEcgRKomOzsb5849vPhu4cKFmDd/vnT56JHDqKqq6pb/HRl5Fa+sW8tKIB6BEKmqX3/di/ETJgAAho8YIXxs769d9n+qq6uRn5eHW7eiERQUhJMnTshcid58uT0a0cjKJAZIV9HV1kTwu1PhZmN0/8sJzHvvBCLjCyA8ZRPY+3ogfPtbSdet+yochy6mspbVwLmzZ5GdnQ1bW1vB+qioKNy5E4vOXAfS0jQkbamqrhYsa2trt7iddgsXPlZWVrIyCezC6iI1dRK8/sMVPPhRJxIB7y/zgZamSLDdgjFugvA4HZXF8FAjDQ0N2P/bPpn1+/buVXhZCgryBcu2dnYtbmfXwvrCggJWJjFAutLF2FzsPZsoXfZwNMGKqQOky+ZGunh94bCHv+Jq6vHmj1dZu2pm//79aJBIpMvlZWUICjqm8HLcjIoSLDs7O8PV1VVmuwn3u9weKCkpQWoqf/QQA6TLvb/3OnKLHw6EvjxnEBwtxQCANxcOg5nhw+6ArftvIqOggrWrZnJzcnD6zGnp8qFDh1DdrDtJEUKCg1FfXy9Y99nnX8DH1xdisRgOjo54+ZVXMWXqNME2R48c6dT4CRE4BtKy0so6bNoViS/XjAYA6Oto4u2lI7AjKBbzxjz8dXcjsRA7j99lzaqpdWvW9HgZsrKy8MP332PlqlXSda5ubvhh549ovdurAN98vYMVSDwC6S5BV9IRcjVduhw41B471o6RLtdLGrDx+wg08Fcc9bDt2/6L//34o1zbpqamYtWKFcjLy+OOIx6BdKf/+ykSAV42MNK/d2aLqfhh19WOY7GITS9hrRKUYVD/w39/gAO/78eT8+ZjxIgRcHRygqGhIWpra1FUVITbMTE4dSoUQceOoaamhjuNVI6oq1/Qcvx6wc9/satPlxd68cQ+eP85b8G6pOwyTHsrBDV1EtZqD6oI3sCdoOTE07ZyJ6jTdzL5smA5/8zHIrW+En3P6QTcSCwUHpnsimR4EBGBYyBtamwEknLKZI5AiIiIAUJERAwQIiJigBARETFAiIiIAUJEROCFhHJ6ZcdFvLKDd4EjImKAEMnBwMAA8+bPx/gJE+Hu7g4zMzOUlZUiOzsHN6NuIDg4GFevXEFDQ0OLz9fX18fTixZj0qRJcHF1haGhIYoKCxF9KxpHDx9BSEhwi89b9vxybHjtNbnKeC0yEkuXPNPq4x0tAxEDhKiDxo0bh3feex8WFhaC9ebmFjA3t4CXlxcWPr0IK19YjvDwcJnne3h44Isvv4K1jY1gvbWNDQJtbBAYOAnzw5/CK+vWoqKie2ZzVoYyEIFjIKROHps8Gds//0ImPORla2uL737YKdNwN+fv749tn30GkajLZ/lRijIQ8QiE1IqdnR3effc9aGpqomk30VdffYkbN26gvq4ODg4O8PD0xJSp01AvkZ3S5vU3/wkTExPpcmJiAl5bvwHJyUkYP34C/vXvf0NXVxcAMGqUH+bMfRIHft/fapkenza13Td/6uoyEPEIhOgRVqxcCUMjI+nypUsXsey5Z3E+LAzlZWWorq5GQkICjh45gpfXrsHliAjB8+3t7REYGChY9/bmzbhzJxY1NTX4888Q7P55l+DxpUuXdul7UIYyEDFASK1oa2tj9hNzBOs++ve/IZHIP3Fm4KTHBN1BZWVluHpVeMvj06dOCZb7DxgAJyfnLnsfylAGIrALi9SJ18CB0NfXR9M79xkZG2PbZ59h+LDhMDI2RklJCaKibmDvnl8QFnZO5jUGDhwoWE5KSpK5dWxiYmKL/zstreVuqm2ffQ5bW1vo6emhtLQEcXF3cSo0FAd+34/KykqFlIGIAULUhn79+gmWTUxMZG4Na2FhgYkTAzFxYiB+27cPWzZvEjTO9g4Ogu2LCgtl/k9xcTEaGhqgoaEh6HZqTd++fdH0LDA/Pwv4+fnhuWXL8Mq6tYiJiRFs3x1lIGKAdFDyzoWCZddle1mbvVDTQWcA0NJq+yM7f8ECZGRkCO4vbmRoKNimuqYasrcIaERdXZ10EBsAjIwM0ZGxjh1ff4O5c55Afn5+j5SBCBwDIYKgMZU2vtXVWP+3v2GUjzfmzJ6FmzejBI+vXLVK0O3VXGunx7Z12mx1dRWCjh3DPzZuxJNz58BvlC/GBPhj1coVuBUdLdjWzNwcL6xY2eb76kgZiBggRO3Q0sV0v+37FSHBQaioqEB8fDze3rwZza9WHzZ8uHS5rLxcGEo6sqGkoaEBbW1twbqysofP+2XPHry2YT2OHD6EuDt3UF5WhuLiYlw4fx4vLH8emZmZgudOmDhB+FpdUAYiBghRO+Tk5Misaz6+cOfOHZmzsmyaXKyXmZEheMzcwlzmNU1MTWV+/TcPhdaUl5fj7JkzEHZlOQher7vLQMQAIWoeFrduoaWxgkepqno4xnCr2Wu4ubrJNNR93N3l+t+Q+7bLwjL2RBmIGCCk1lJTU5GYmIC2TokdMGCA4Cp1AEiIvyv9O/TkCUGDbmhkhJHe3hB2OQkv8ou7c0fu02cNjYwwbvx4wbr0tDTB/+zuMhAxQIhasPvnnyE80+opTJ06DQYGBujTpw/e2rRZ8PjduDjEx8ejaTdQaGioYJtNmzZjwAAP6OrqYurUaVi0eLHg8V27fpL+7eTkjAMH/8D6DRswZsxYuLq5wcDAACYmJvAPCMB3330vc7pt8xl1O1sGImUk6uoXtBy/XnDsLnb1AU/jVR8VwRu6/leOhgb+99MuwcB4ayQSCV5Y/jyuXL6M5vNp/fb7AZnTglsScekSXlj+vPSIwdnZGceCQ+Qub3paGubPexLlzQbOO1OGriSetpUfVHX6TiYLvwv5Zz4W8QiE1EZDQwNe/Mtqmak/Wjpja/3fXpUJDwDIysrCiuXPI7eFQfmmLl68iLVrXupwwx0VFYXlzy+TCQ9FloEIvJCQCIK5o5Y9uxTTH38cM2fOgqeXF8zMzFBdVYXU1FSEhZ3Dnt27kZeX1+pr3L59GzNnPI6nFy3CpMcmw9XVFWKxGEVFRbgVHY3Dhw61eDOn1NRUzJk9C6NG+cF31Cg4OTnBzNwcZmZmqKurQ35+HqJvRiM4OAinQkNbvZlVZ8pABHZhgV1Y7MKiHsYuLHZhgV1YREQEnoVFREQMECIiYoAQERExQIiIiAFCREQMECIiYoAQEREDhIiIiAFCREQMECIiYoAQEREDhIiIGCBEREQMECIiYoAQEREDhIiIGCBERMQAISIiYoAQEREDhFSMeNpW7gTWDzFAiIiIGCDEX7msF9YLMUCIjRWxPogBQmy0iPVAKkuLu4AU0XhVBG/gzmBwEAOEiI0ZEbELi4iIGCBERAR2YakvZytDhLw3Dfo6mgCAmNRizN5yHPWSBsF2L0wdgLcWDZMuf3IgGv/94xZ3IBHxCERdpeaV48N9UdJlL2dTvDTTU7CNi7UhNswbLF2+nVaMz4/c5s4jIgaIutt5Ig4RcXnS5bWzveDhZAoAEImAj17wlR6h1EsaseHbCJkjFCIiBogaamwE/v5dBKprJQAALU0NbF3hCy1NEZ6d1A++A6yk235xNAa3Uoq404iIAUL3JOeUY+vvN6XLg1zMsGXJSGxcMES67k56CbYfiuHOIiIGCAl9HxKHyPgC6fIzE/vAQPfeeQ+Shka89l0E6urZdUVEDBBqpqGxERu+vYSaOonMYzuOxSIqqZA7iYjA03g7KXnnQpUtu+uyva0+lphdhsj4Avh7WgvW7wtL4qeXiHgEQq2b7u0oEx4A8PaSEdw5RMQA6eiv9rZ+ufcGZoY6ePfZkWjapfXA2EG2WDjOnZ9gImKAkKwtS0bCwlhPuvzS5xeQlF0mXf7nomGwNdPnjiIicAyki8cPVNnkEQ6Y7ecsXd4floygK+nILa7GvjcDoSESwUhfG+8v88byT87xk0xEPAIhwESsg/ef85Yu5xZX4e091wAAV+Pz8cOfcdLHAofa48kAV+40ImKAELDpmeGwMnnYdfXGzisoqaiVLn+0/yaScspa3Z6IiAGihpofURwMT8GJ65mCbaprJXjt2wjpoLqJWAfvNTliISJSBFFXv6Dl+PWNTZfFrj7cy0REPaQi+bJgOf/MxyIegRAREdiFRUREDBAiImKAEBERMUCIiIgBQkREDBAiImKAEBERA4SIiIgBQkREDBAiImKAEBERA4SIiBggREREDBAiImKAEBERA4SIiBggRETEACEiImKAEBERA4SIiBggRETEACEiImKAEBERA4SIiBggRETEACEiot5Ii7ugfUzFOgjwskEfOyMY6mujrLIOCVmlCL+di+KKWu4gImKAkJCutib+Pn8wlgT2ha62pszjNXUS7AqNx4e/3URNnYQ7rJcb6GKGWylF3BHEAKG2ifW0sPvvEzHU3bzNgHlh6gB497PC4g9PoaK6njuulzXQ9hYGmOPvgrkBruhnbwzXZXtZUcQAobZ98LxPm+HR1FB3c/xrmQ/WfRXOHdcLGmhjA23M8HHC3ABX+PS3gkjEeiJigMjJy9kUs0Y5S5dT88oRdCUddzNKUVlTD7GeFvo7mGDaSEc4WYkBALP9nPHF0duITSvmDlTBBlpbSwOBQ+0xN8AFgUPtoaPFc03k4edhjZm+ThjsZg4bU32I9bRQUV2PnOIq3EwqxJGINFyMzeWOYoB0HRtTfTw23B7VdRLsD0t+5PbzRrtCT0cTJ69nIruoqtvLN3+Mm/TvTw/ewvZDtyBpaJQ9Svn1BtY9MRAvPzEQAPDUWDe8vfsaP2Eq0kCLRIBPPyvMCXDBDB8nmIh1Wt02KacMxyMzWJH3WRrr4dPVfhgz0EbmMSN9bdia6WOomzmWBPZF2K0cvPr1ReSVVHPHMUA6b7afM958ehh+C0uSK0BGeVjjqbFuEOvdwNdBsd1eviFu97quDoan4NOD0a1uJ2loxCcHouFibYg5/i7S55FyN9B97Y0x198FcwJc4GAhfuT2j70RhPjMUlbofXo6mtjzj4noZ28s1/ZjBtpg98aJmL35T1TV8mQTBkgnjR1oCwAIkbPBCL6SjqfGumHsQBuFBIiDhQEA4McTd+Xa/scTdzHH30X6PGX0INyikgrVvoE+8f70Vh+rlzQiIi4XIVczsGXJCABQifBQZP0un9JfEB71kgbkFlejtKoOEkkDtDQ1YGygDSsTPWhp3jvS7GdvjOVTB+DzwzFsgRkgneNiYwgASJDzi5mYXSp4Xnd78Es5LqNEru3vpN/bztRQV2kr/dCmyQCgkEFqVWugq2slOBudjZDIdJy8lim9tudB+VSBIut3ho8TAOB6QgHe23sd1xIKUS9pkG1oNDUwoq8F3lw4DEPdzTHDx4kBwgBBl/SfAkBWYaVc2z8Y97Aw0lNI+XS07l3zIe9puZU19fdP6+XAq6o10LX1DfjheBz+CE9BbHoJK0sOrjZGAIAXP7/Q5ne4XtKAiDt5+Mtn5xH+n1lwVdAPQOrlAaKlee+0G31dLbn6RPXuX8SnraCB1wfle/8573Y9T4Pne6pcA62jpYEXZ3jixRmeSMktR/DVdIRcTce1hAJWXmufc417n/O6+ga5tn+wnYjfDwZIVygqr4WtmT4mDLbD7xeSH7n9xKF2959Xo9ByLp7Yh5+WXthA/xmZgYlD7GR+kLhYG2L1dA+snu6B3OIqVl4rUnPLMcDRBJ+sHoXNu64hIav1Lsh+9sbY9My9I820vHKFlG/jgiEAgH/vi2Jl9cYAiUktgq2ZPjY+NQSX7+YhLa+i1W2drMT4x1ND7z+P11ioAmVvoFdtC4OJWAczfJ0w198V3v0sZa5FsTbVl/69/UV/hERm4HRUFsqr6li/kRkY4GiCsQNtcfJf01FYVoP0/AqUV9dBImmEpqYIRvo6cLAwgLmRruB5ivDiDE8GSG8OkFNRWQgcag8bU30c3TIVnx+OwZGINGQUVDQ5E0qMmb5O+OtMT+mgduiNTNaeClCFBrqkoha7TyVg96kEOFqKMTfABXP8XdDHTvbU1FmjnDFrlDPq6hvQb8U+ta/fr4NiMW+0K+zvn3VobqQrCIqWZBVWYsexWH45eoEu74i0HL9ecJWd2NWnze31dTRxbutM6WA6mgxGV1TXw0BXC2I9Yc4VlFZjzIYjCjmPvKVGRF5tHc53lfaOzQAPu+N6YqqQRzXQaNJX3tMN9BA3c8wNcMGsUc4yn09F7T9VqF8Xa0N8tXY0PJ1MH7nt7bRi/GX7eaTkKqYLK3nnwh77rCuLiuTLguX8Mx+Les0RSFWtBK9+fQk/rh8nGHg20NWCga5s8RoaG/HqN5cUdhGSIkIAajQ2k55fge2HYrD9UEybDbS2ElydHpVUiKikQry75zrGDrLF3AAXTBnhCH0dTdZvEym55Zi1+U9M93bCrFHOGOxqBmtTfWhqiCBpaERucRVuJhfh8KVUBF1JQ72kkT/dwS6sLnMuOhsrPg3Dp6v9YGyg3ep2pZV1ePXrizh7M5s11wsoQwMtD0lDI05HZeF0VBbEelqYNtIRcwJcWIEQXtNz+FIqDl9KRdMZqpXl1gbfvzq23c9Z/sk5VqyqTKYYeiMTY187giWBfTFxiB3cbY1gbKCD0spaJGaX4VRUFnaFxqOEN23qdVSpga6orsf+88nYfz6ZFfcIynRfnMCh9qwQ9MIxEGV3ZdsTHX6u97o/oO5jNOAdJ9WqfpVt/z0YA+mI3jJu0qvHQKACM40qM1ULAWW9JbCy3nFSVeqXd+wEu7DA6dxJDRsYZb7jpCp8P1Thjp1D/vo7v4Sczl3x07kfaTIo2OqXQ0cTE4fYSWcbZQCrVgOjzHecVPbvh6rcsbO0khd9cjp3KH469zVfhrd5Y6TFE/rgpZmegvB48GuaDYzyNzDKfsdJZf9+8I6dDBBwOvf2T7A4b7Qb1j3hJbjHRV19A/aeTcT2QzHIUdD0HGxg0KvvOKns3w/esZMBAk7nDrln2J3t54xX5gwSTEctaWjE7+eT8enBW4IpWBjAyt/AKPsdJ5X9+6Hs+y+/lLfO5XTu6Lnp3IF7t2OdOsIRf3tyEPo7mKDpVfFHLqXhkwPRSMopYwCrYAOj7HecVPbvh7LvP0WcSq/ONJRhOncAmDDYTq7tFT2d+4Qhdji8eQq+WjtaEB4hV9Mx7Z8hWPdVeI+FR/MGRh6q0MA0fR7U/I6Tyv796I137CRO595ldv5tHJrfWW1fWDKikwvh098SPv0tW33uz6cS1P5+KsrewCj7HSeV/fuh7PtP2S8EZoBAvaZz19LUwKLx7sB490duq4gAYQPTu+84qezfD2Xff8p+ITADpJN+O5eEl58YCEtjPRgbaOP1hUPx+sKhj5zO/bdzSaw9NjDo7bPeqsr3g3fsZICA07mrHjYwvRu/H+jVFwIzQNC7p3Of9HoQGxji90NFKfuFwOBsvOiy2XhNxDqczh0dn65a3gbm5PVMzoYK1ZvtVhm/H6o4G7QyXQgMFZ+Nt8cDZKCLGW6lFDEB2MBwunk10hPfe2W8EJgB0skASd65EHczS3HgQjL+CE9Vugp8MFlhbX0D9jUbN7j55ZOtPm/Km8FyX9xHPeflJwbi8yO3US9pkPs5ViZ6eO85b6zaFqb25WsPewsDzPF3wdwAV/SzN1bY/TaU+UJg3g+kC/SzN8bf5w/Ba/OG4HJcHg5cSMbRy2lKMYPmlJEOeGfpSJy9mS0TIEb6rXcXBXhZyzW5IfWsV+cOwjRvR2z4NkKuX8RPBrhi0zPDpWezqXv5HsXYQBszfJwwN8AVPv2toOCT6zBhiB02zBuMQS5mgvUhV9Px8e/Rcl+fRCpwQymRCPAdYAXfAVbYsnQkQm9k4sCFFITeyERdfUOPlMmnnxUA4M9rGe16XoCHTY8HiLaWBtbO9sLj3k4wN9JFbnEV/ryWgR3HYhV+PwZlLp+nkyn++L/J+OJoDLYfimnxs2Zrpo/3l3n3yK1Rlb18LdVr4FB7zA1wQeBQe+ho9dzZTcp+ITADpJN+OB6Hmb7OsDLRa3YBmgamjXTEtJGOKKmoxdHLaTh4IQWX7+ahsVFx5evveO+Q90ZiQavbNA0KB0sD+HlYo5+DsULKt3HBEKya7gHg3nxT67+5JH3sPytHCWbCNTfShYeTKcYPssO89062q1ukt5av6cDqutkDMXWEI177LgJRSYXSxxaOc8c/Fw0THHE2KPJDqALlE4nu/diaE+CCGT5ObR4BJeWU4XhkBi8EZoB03pafr+Gd3dfh72mN2X7OmDbSUebDZyLWweIJfbB4Qh9kFFTg4IUUHAhPQXxm9w+ymhneK0tOceuzeq7/9pLgau9zH82EuZFipuLoa2cMTQ0RisprsXlXpHT9IBczQeOMZvfcWDTBHT+djFf78r2z5zo2zBsMfZ17V8wPcDTBgbcew45jsdgXloS3l4zA2EG2Mg3ga99GKKR+lb18fe2NMdffBXMCXARnNLXmsTeCFPK9JajHZIoPfi2dj8nBxu8vw/vlP7ByWxiOXEpt8VoFBwsxXprlhRPvT1dI2czuz8nU0txRReW10snuHsgqrJL+moYCp3P/NuQOyqoejhnN8hM2zknZZYiIe3j09ri3E8sH4LuQO5j2z2BE3MmTrtPUEOGvMz1x6oPHBY1zQ2Mjvgu5g+lvheDK3XyWD8CJ96fjpVleLYZHvaQRF27nYFOTHw4MDx6BdKu6+gYcj8zA8cgMGOhqYfJwB8z2c8b4wbY9cqVovaQBOloasDLRQ2aB8Kyq4WsOoLXJAxVV1gdBdexymmC9b38r6d+X4/Lx9AehkDQ0YvmU/vi/xcMxwNGE5bsvJbccCz8IxbOT+mHjgiEtXoCZlF2GDd9G4Gp8vsI/g8pevqaqayU4G52NkMh0nLyWieL7p41vWTKiR8qj7BcCM0C6UWVNPf64mIKErFIUltVgwVg3hZehsKwGBrpamDLcATvlmJI8UMGz3Rrq3ev3zsivEPSXezmbSpd/Cr0rvYnTwfAU/N/i4TA20GH5mmhsBH4+FY/+DiZ4ptm0Kw2Njfjwt6gebZyVvXwAUFvfgB+Ox+GP8BTEpivH2U28lkhNA8TNxghP+Dtjtp8L3G2Neqwc0SlFcLQU4+U5g3DuVk6bH0h7CwOsf3IwAOC2gma71dS4d16kZZMjpGHuFtC9f98PALgQkyv9+8HZTXUKGqBW9vI94OFkiq0rfGVO9wTuXYD25ZrR2B+WjLf3XOuR2RCUvXzAvRNfXpzhiRdneCIltxzBV9MRcjUd1xIK2NIyQLqfrZk+Zo5yxhN+Lhjsaoa2urkUNZvsyeuZmDbSEWaGOji0aTI+OxyDw5dSkd7kF7WduQEe93HCmlle0kH30BtZUNQtO+3MDbBquge2/BwJTQ0N/HWmJ5reg7zpbT0dLe/1VSuqkVH28mlpauClmZ5YO9tLZj6kyPgC+HtaS9fNG+OKsYNs8MbOKzhxPZPlA/BnZAYmDrGTuUGZi7UhVk/3wOrpHsjtwWlB2jsLdFNv/HiFCaHsAWIq1sHjPk6Y7ecM3wFWrU7j3dgIXLmbjwPhyTgakaawBuaP8BT8be4g2JkbQKynhY0LhmDjgiFtznZbWFaD38IUM9vt1fgCzPQ1wLLH+mGuvwsACM5iOx0lDLJx9wddFdXFpuzlO7RpsqA7DQAi4wuw4dtLSMwuw3RvR7z77EhY3L+vhLWpPr59ZSwOhqfglR0X1b58q7aFwUSsgxm+Tpjr7wrvfpYyFwtam+pL/97+oj9CIjNwOioL5VV1Sj0LNANEBQLkyrYn2hxwTsgqxcHwFBy4kCL41Q8F9uu++vUl7HptgvTeFkDbs92+8vVF6Y2RutuPJ+Iww8cJIhFkTn+WNDTif01OhdUQibB0Ul8AQGxaCcsHCBrn6loJtv5+E9+HxEmvowi6ko6LsbnYsmQkZjc5c2yOv4tCGmhlL9+Do8XdpxKw+1QCHC3FmBvggjn+Li3OgzZrlDNmjXJGXX0D+q3YxxYYPI2304foLXV7/HA8DrO3HMek14Ow/VBMj4THAxdjc7H807PSM0rQxmy3K/8bptDptC/H5eOdPddQLxFeOFZTJ8Fb/7sqOG3y6fHu0vGkpheiqXP5HoiIy8O0t4LxbfAdmYvwisprse6rcKzcFoa8kuoe+Qwqe/keSM+vwPZDMZj0ehBmbzmOH47HCboo0eRqdQKnc0cXTKYI3LuvxZ+R6ThwIQXnorOlZ+UoE2MDbSwJ7IvAofboY2cMI31tpZlu3sXaEI8Nd5Cebnw6KgupeeWCbeaPcZNO9x5yNUOhE1cqa/lufz0fH+6Lws4TcXLNcGAi1sGmZ4bjyQBXhUwGqOzlg5wnUowdZIu5AS6YMsJRelEkp+sHZ+PtbID89Np4HLyQguCr6UoxPxOpF2crQ5kgg5z3X1HEiRzKXr72EutpYdpIR8wJcMHSj87wA8gA6bobShERkeoECDsiiYiIAUJERAwQIiJigBAREQOEiIiIAUJERAwQIiJCr58LK2JDarf/D9+tziwfy8fysXxKVz4egRARETFAiIiIAUJERAwQIiJigBAREQOEiIiIAUJERAwQIiJigBAREQOEiIgYIERERAwQIiJigBAREQOEiIgYIERExADpiPwzH4uaLlckX+ZeJiLqAc3b3+btM49AiIiIXVhERKTmAcJuLCIi9OruK4UegTBEiIh6V3vbbQHSUtoxRIiIFB8e3XH00e1HIN1VaCIi6tnw4CA6ERG7rTpMq7v/Qf6Zj0WW49c3yrNtct1MuV7TVftIj1QQy8fysXwsnyqFRnf3Amkp4k0+eBOW49c3DlyT0+p2Rz+R7/Xaeo17cjpc1oFrwPKxfCwfy9ct5VMURQ0faPTGN0VEpK4U2c5q9dSbk7dbi4iIlPMHupYyvFmGCRGR6vXqKFWX0qXIGLmCZNQILxHLx/KxfCxfbyofOJUJERExQIiIiBggRETEACEiIgYIERExQIiIiAFCRETEACEiIgYIERExQIiIiAFCREQMECIiIgYIERExQIiIiAFCREQMECIiYoAQERExQIiIiAFCREQMECIiYoAQERExQIiIiAFCREQMECIiYoAQEREDhIiIiAFCREQMECIiYoAQEREDhIiIGCBEREQMECIiYoAQEREDhIiIGCBERMQAISIiYoAQEREDhIiIGCBERMQAISIiBggREREDhIiIGCBERMQAISIiBggRETFAiIiI5PL/fieG7dQJHCAAAAAASUVORK5CYII="
+ },
+ "broches": [
+  {
+   "id": "VCC",
+   "nom": "VCC",
+   "x": 10,
+   "y": 90,
+   "type": "alimentation"
+  },
+  {
+   "id": "GND",
+   "nom": "GND",
+   "x": 20,
+   "y": 90,
+   "type": "masse"
+  },
+  {
+   "id": "SCL",
+   "nom": "SCL",
+   "x": 30,
+   "y": 90,
+   "type": "i2c"
+  },
+  {
+   "id": "SDA",
+   "nom": "SDA",
+   "x": 40,
+   "y": 90,
+   "type": "i2c"
+  },
+  {
+   "id": "XDA",
+   "nom": "XDA",
+   "x": 50,
+   "y": 90,
+   "type": "libre"
+  },
+  {
+   "id": "XCL",
+   "nom": "XCL",
+   "x": 60,
+   "y": 90,
+   "type": "libre"
+  },
+  {
+   "id": "AD0",
+   "nom": "AD0",
+   "x": 70,
+   "y": 90,
+   "type": "libre"
+  },
+  {
+   "id": "INT",
+   "nom": "INT",
+   "x": 80,
+   "y": 90,
+   "type": "libre"
+  }
+ ],
+ "reglages": [
+  {
+   "id": "accX",
+   "nom": "Accélération X",
+   "unite": "g",
+   "min": -2,
+   "max": 2,
+   "pas": 0.05,
+   "defaut": 0
+  },
+  {
+   "id": "accY",
+   "nom": "Accélération Y",
+   "unite": "g",
+   "min": -2,
+   "max": 2,
+   "pas": 0.05,
+   "defaut": 0
+  },
+  {
+   "id": "accZ",
+   "nom": "Accélération Z",
+   "unite": "g",
+   "min": -2,
+   "max": 2,
+   "pas": 0.05,
+   "defaut": 1
+  },
+  {
+   "id": "gyroX",
+   "nom": "Rotation X",
+   "unite": "°/s",
+   "min": -250,
+   "max": 250,
+   "pas": 1,
+   "defaut": 0
+  },
+  {
+   "id": "gyroY",
+   "nom": "Rotation Y",
+   "unite": "°/s",
+   "min": -250,
+   "max": 250,
+   "pas": 1,
+   "defaut": 0
+  },
+  {
+   "id": "gyroZ",
+   "nom": "Rotation Z",
+   "unite": "°/s",
+   "min": -250,
+   "max": 250,
+   "pas": 1,
+   "defaut": 0
+  },
+  {
+   "id": "temperature",
+   "nom": "Température",
+   "unite": "°C",
+   "min": -40,
+   "max": 85,
+   "pas": 0.5,
+   "defaut": 25
+  }
+ ],
+ "simulation": {
+  "vcc": "VCC",
+  "gnd": "GND",
+  "resistance": 1300,
+  "tensionMin": 3,
+  "briques": [
+   {
+    "modele": "registresI2C",
+    "adresse": 104,
+    "constantes": [
+     {
+      "registre": 117,
+      "valeur": 104
+     }
+    ],
+    "mesures": [
+     {
+      "registre": 59,
+      "reglage": "accX",
+      "echelle": 16384,
+      "decalage": 0,
+      "ordre": "fortDabord"
+     },
+     {
+      "registre": 61,
+      "reglage": "accY",
+      "echelle": 16384,
+      "decalage": 0,
+      "ordre": "fortDabord"
+     },
+     {
+      "registre": 63,
+      "reglage": "accZ",
+      "echelle": 16384,
+      "decalage": 0,
+      "ordre": "fortDabord"
+     },
+     {
+      "registre": 65,
+      "reglage": "temperature",
+      "echelle": 340,
+      "decalage": -12420.2,
+      "ordre": "fortDabord"
+     },
+     {
+      "registre": 67,
+      "reglage": "gyroX",
+      "echelle": 131,
+      "decalage": 0,
+      "ordre": "fortDabord"
+     },
+     {
+      "registre": 69,
+      "reglage": "gyroY",
+      "echelle": 131,
+      "decalage": 0,
+      "ordre": "fortDabord"
+     },
+     {
+      "registre": 71,
+      "reglage": "gyroZ",
+      "echelle": 131,
+      "decalage": 0,
+      "ordre": "fortDabord"
+     }
+    ]
+   }
+  ]
+ },
+ "code": {
+  "variable": "mpu",
+  "bibliotheque": {
+   "fichier": "SSAMPU6050.h",
+   "source": "#pragma once\n#include <Arduino.h>\n#include <Wire.h>\n// MPU6050 : accélération (g), rotation (°/s) et température (°C), réglages d'origine (±2 g, ±250 °/s).\nclass SSAMPU6050 {\n public:\n  explicit SSAMPU6050(uint8_t adresse = 0x68) : a(adresse) {}\n  bool begin() {\n    Wire.begin();\n    ecrire(0x6B, 0); // réveil\n    return lire8(0x75) == 0x68;\n  }\n  bool present() { return lire8(0x75) == 0x68; }\n  float accX() { return lire16(0x3B) / 16384.0; }\n  float accY() { return lire16(0x3D) / 16384.0; }\n  float accZ() { return lire16(0x3F) / 16384.0; }\n  float temperature() { return lire16(0x41) / 340.0 + 36.53; }\n  float gyroX() { return lire16(0x43) / 131.0; }\n  float gyroY() { return lire16(0x45) / 131.0; }\n  float gyroZ() { return lire16(0x47) / 131.0; }\n private:\n  uint8_t a;\n  void ecrire(uint8_t registre, uint8_t v) { Wire.beginTransmission(a); Wire.write(registre); Wire.write(v); Wire.endTransmission(); }\n  bool demander(uint8_t registre, uint8_t n) {\n    Wire.beginTransmission(a);\n    Wire.write(registre);\n    if (Wire.endTransmission(false) != 0) return false;\n    return Wire.requestFrom(a, n) == n;\n  }\n  uint8_t lire8(uint8_t registre) { return demander(registre, 1) ? Wire.read() : 0; }\n  int16_t lire16(uint8_t registre) {\n    if (!demander(registre, 2)) return 0;\n    uint8_t fort = Wire.read();\n    uint8_t faible = Wire.read();\n    return (int16_t)((fort << 8) | faible);\n  }\n};\n"
+  },
+  "aInstaller": "SSAMPU6050.h : copiez ce fichier de SSABlock à côté de votre programme.",
+  "global": "SSAMPU6050 {nom};",
+  "setup": "{nom}.begin();"
+ },
+ "blocs": [
+  {
+   "id": "accX",
+   "libelle": "accélération X de %1 (g)",
+   "type": "nombre",
+   "code": "{nom}.accX()",
+   "absent": "0"
+  },
+  {
+   "id": "accY",
+   "libelle": "accélération Y de %1 (g)",
+   "type": "nombre",
+   "code": "{nom}.accY()",
+   "absent": "0"
+  },
+  {
+   "id": "accZ",
+   "libelle": "accélération Z de %1 (g)",
+   "type": "nombre",
+   "code": "{nom}.accZ()",
+   "absent": "0"
+  },
+  {
+   "id": "gyroX",
+   "libelle": "rotation X de %1 (°/s)",
+   "type": "nombre",
+   "code": "{nom}.gyroX()",
+   "absent": "0"
+  },
+  {
+   "id": "gyroY",
+   "libelle": "rotation Y de %1 (°/s)",
+   "type": "nombre",
+   "code": "{nom}.gyroY()",
+   "absent": "0"
+  },
+  {
+   "id": "gyroZ",
+   "libelle": "rotation Z de %1 (°/s)",
+   "type": "nombre",
+   "code": "{nom}.gyroZ()",
+   "absent": "0"
+  },
+  {
+   "id": "temperature",
+   "libelle": "température de %1 (°C)",
+   "type": "nombre",
+   "code": "{nom}.temperature()",
+   "absent": "0"
+  },
+  {
+   "id": "present",
+   "libelle": "%1 répond ?",
+   "type": "vraifaux",
+   "code": "{nom}.present()",
+   "absent": "false"
+  }
+ ],
+ "documentation": "Accéléromètre et gyroscope I2C (adresse 0x68). Relie VCC au 5V, GND à GND, SCL à A5 et SDA à A4.",
+ "licences": [
+  {
+   "nom": "SSAMPU6050 (SSABlock)",
+   "licence": "MIT",
+   "texte": "Code SSABlock, licence MIT. Copyright (c) 2026 Boureima Issa Adamou Razak. L'autorisation est accordée, gratuitement, à toute personne d'utiliser, copier, modifier et distribuer ce logiciel, à condition de conserver cette notice. Le logiciel est fourni « tel quel », sans garantie d'aucune sorte."
+  }
+ ]
+}
