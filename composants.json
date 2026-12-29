@@ -6,12 +6,108 @@
    "version": "1.0.0",
    "nom": "Capteur DHT11",
    "description": "Température et humidité.",
+   "categorie": "Capteurs",
    "moteur": 1,
+   "date": "2026-12-27",
    "chemin": "composants/dht11/1.0.0/paquet.json",
+   "taille": 24510,
    "sha256": "214822319ebb131324bb2d73be1d5d6a7fc02aa15c1244bb0048c37743248ff7",
    "image": {
     "chemin": "images/composants/dht11-1-0-0.png",
     "sha256": "ab03353272068ad2c5f7f260c294d8ec8f7aaa3d1243011d57bbcfe3c88ee09f"
+   },
+   "presentation": {
+    "reference": "DHT11 (Aosong)",
+    "usage": "Mesurer la température et l'humidité de l'air ambiant avec un seul fil de données.",
+    "principe": "Un élément dont la résistance varie avec l'humidité et une thermistance sont lus par une petite puce intégrée. Celle-ci envoie à la carte une trame numérique de 40 bits : humidité, température et octet de contrôle.",
+    "projets": [
+     "Station météo de classe",
+     "Alerte de température dans une pièce",
+     "Ventilateur commandé par la chaleur",
+     "Surveillance d'un poulailler ou d'une réserve de grains"
+    ],
+    "problemes": [
+     "Savoir si un local est trop chaud ou trop humide",
+     "Déclencher automatiquement une ventilation",
+     "Enregistrer l'évolution du climat d'un lieu"
+    ],
+    "domaines": [
+     "Domotique",
+     "Agriculture",
+     "Stockage",
+     "Enseignement"
+    ],
+    "caracteristiques": [
+     [
+      "Tension d'alimentation",
+      "3,3 à 5,5 V"
+     ],
+     [
+      "Courant en mesure",
+      "0,5 à 2,5 mA"
+     ],
+     [
+      "Température",
+      "0 à 50 °C, précision ±2 °C"
+     ],
+     [
+      "Humidité relative",
+      "20 à 90 %, précision ±5 %"
+     ],
+     [
+      "Communication",
+      "Un seul fil de données (protocole propre au capteur)"
+     ],
+     [
+      "Intervalle de lecture",
+      "Au moins 2 secondes"
+     ],
+     [
+      "Broches du module",
+      "3"
+     ],
+     [
+      "Dimensions",
+      "Variables selon le module"
+     ]
+    ],
+    "source": "Valeurs de la fiche technique Aosong ; elles peuvent varier selon la série et le module.",
+    "broches": [
+     [
+      "VCC",
+      "Alimentation positive"
+     ],
+     [
+      "DATA",
+      "Données, dans les deux sens"
+     ],
+     [
+      "GND",
+      "Masse"
+     ]
+    ],
+    "liaisons": [
+     [
+      "VCC",
+      "5V"
+     ],
+     [
+      "DATA",
+      "D2"
+     ],
+     [
+      "GND",
+      "GND"
+     ]
+    ],
+    "bibliotheque": "DHT.h (Adafruit, licence MIT)",
+    "utilisation": "Placez le capteur, reliez ses trois broches, puis utilisez les blocs du DHT11. Initialisez-le au début du programme et attendez au moins 2 secondes entre deux lectures. DATA peut utiliser une autre broche numérique que D2.",
+    "blocs": [
+     "initialiser DHT11",
+     "température de DHT11 (°C)",
+     "humidité de DHT11 (%)",
+     "lecture de DHT11 valide ?"
+    ]
    }
   },
   {
@@ -19,12 +115,136 @@
    "version": "1.0.0",
    "nom": "Capteur MPU6050",
    "description": "Accéléromètre et gyroscope.",
+   "categorie": "Capteurs",
    "moteur": 1,
+   "date": "2026-12-28",
    "chemin": "composants/mpu6050/1.0.0/paquet.json",
+   "taille": 22772,
    "sha256": "607fce18d9859ed0ba20fadd3a78f4be902419dcd093b8870d4219e15687da51",
    "image": {
     "chemin": "images/composants/mpu6050-1-0-0.png",
     "sha256": "10c1d8c7e83e8300c126af8eea7e760c89ee9a081b02ba052b1cd08fdbd79e9e"
+   },
+   "presentation": {
+    "reference": "MPU-6050 (InvenSense), module de type GY-521",
+    "usage": "Mesurer les accélérations et les vitesses de rotation selon trois axes.",
+    "principe": "De minuscules masses mobiles gravées dans le silicium (technologie MEMS) se déplacent sous l'effet de l'accélération ou de la rotation. La puce mesure ces déplacements et les range dans des registres que la carte lit par le bus I2C.",
+    "projets": [
+     "Niveau électronique",
+     "Détection de chute ou de choc",
+     "Stabilisation d'un robot",
+     "Commande par inclinaison de la main"
+    ],
+    "problemes": [
+     "Connaître l'inclinaison d'un objet",
+     "Détecter un mouvement brusque",
+     "Mesurer la vitesse à laquelle un robot tourne"
+    ],
+    "domaines": [
+     "Robotique",
+     "Drones",
+     "Objets portés",
+     "Jeux"
+    ],
+    "caracteristiques": [
+     [
+      "Alimentation de la puce",
+      "2,375 à 3,46 V"
+     ],
+     [
+      "Alimentation du module",
+      "3 à 5 V sur les modules munis d'un régulateur"
+     ],
+     [
+      "Courant (puce, 6 axes)",
+      "environ 3,8 mA"
+     ],
+     [
+      "Accéléromètre",
+      "±2, ±4, ±8 ou ±16 g"
+     ],
+     [
+      "Gyroscope",
+      "±250, ±500, ±1000 ou ±2000 °/s"
+     ],
+     [
+      "Communication",
+      "I2C jusqu'à 400 kHz, adresse 0x68"
+     ],
+     [
+      "Broches du module",
+      "8"
+     ],
+     [
+      "Boîtier de la puce",
+      "4 × 4 × 0,9 mm"
+     ]
+    ],
+    "source": "Valeurs de la spécification InvenSense MPU-6000/6050. Vérifiez la tension acceptée par votre module.",
+    "broches": [
+     [
+      "VCC",
+      "Alimentation du module"
+     ],
+     [
+      "GND",
+      "Masse"
+     ],
+     [
+      "SCL",
+      "Horloge I2C"
+     ],
+     [
+      "SDA",
+      "Données I2C"
+     ],
+     [
+      "XDA",
+      "Données d'un capteur auxiliaire"
+     ],
+     [
+      "XCL",
+      "Horloge d'un capteur auxiliaire"
+     ],
+     [
+      "AD0",
+      "Choix de l'adresse I2C"
+     ],
+     [
+      "INT",
+      "Signal d'interruption"
+     ]
+    ],
+    "liaisons": [
+     [
+      "VCC",
+      "5V"
+     ],
+     [
+      "GND",
+      "GND"
+     ],
+     [
+      "SCL",
+      "A5"
+     ],
+     [
+      "SDA",
+      "A4"
+     ]
+    ],
+    "bibliotheque": "SSAMPU6050.h (bibliothèque SSABlock, licence MIT)",
+    "utilisation": "Reliez VCC, GND, SCL et SDA, puis utilisez les blocs du MPU6050. Les broches XDA, XCL, AD0 et INT restent libres dans la simulation.",
+    "blocs": [
+     "accélération X de MPU6050 (g)",
+     "accélération Y de MPU6050 (g)",
+     "accélération Z de MPU6050 (g)",
+     "rotation X de MPU6050 (°/s)",
+     "rotation Y de MPU6050 (°/s)",
+     "rotation Z de MPU6050 (°/s)",
+     "température de MPU6050 (°C)",
+     "MPU6050 répond ?"
+    ]
    }
   }
  ]
