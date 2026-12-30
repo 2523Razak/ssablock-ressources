@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "version": 1,
+ "categories": [
+  {
+   "id": "decouvrir",
+   "nom": "Découvrir l’électricité",
+   "lecons": [
+    {
+     "id": "introduction-electricite",
+     "version": 1,
+     "chemin": "cours/introduction-electricite/1.json",
+     "sha256": "2b50d6557c9a4a6865080e3bf7e327fc4905ab7e2ee199892b867d563b0d2217"
+    },
+    {
+     "id": "charge-electrique",
+     "version": 1,
+     "chemin": "cours/charge-electrique/1.json",
+     "sha256": "015426921588634b760c7a0c0a198c97ab6869153b21a5536fdb4eee1e789f19"
+    },
+    {
+     "id": "tension",
+     "version": 1,
+     "chemin": "cours/tension/1.json",
+     "sha256": "394f35d6551e45e40b7463e5cc91698a112cd337081421c3b910f49ad2e5709f"
+    },
+    {
+     "id": "intensite",
+     "version": 1,
+     "chemin": "cours/intensite/1.json",
+     "sha256": "70a1a8c5ff049822a1e5e31e7a9ae8e6dfa32482e95b232793165307e3d2fcc8"
+    },
+    {
+     "id": "resistance-electrique",
+     "version": 1,
+     "chemin": "cours/resistance-electrique/1.json",
+     "sha256": "46eab0234212f69ac9c2c878fc4dee90eea59443183b858185bc31abbe6ad0d7"
+    }
+   ]
+  },
+  {
+   "id": "circuits",
+   "nom": "Lire et monter un circuit",
+   "lecons": [
+    {
+     "id": "schema-electronique",
+     "version": 1,
+     "chemin": "cours/schema-electronique/1.json",
+     "sha256": "9a17179a8f1a3c7ef01474bd1b24b34d22744a489db609c618294d53824e6d48"
+    },
+    {
+     "id": "plaque-essai",
+     "version": 1,
+     "chemin": "cours/plaque-essai/1.json",
+     "sha256": "1db097e30e751dee81f36cd2c577661e8bd9603b490b1f5890126afb26de4b08"
+    },
+    {
+     "id": "multimetre",
+     "version": 1,
+     "chemin": "cours/multimetre/1.json",
+     "sha256": "33dd90dc3811db45506a93f2cac73e8cc0483bec924a8c5464f6d321e9070197"
+    }
+   ]
+  },
+  {
+   "id": "lois",
+   "nom": "Les lois de base",
+   "lecons": [
+    {
+     "id": "loi-ohm",
+     "version": 1,
+     "chemin": "cours/loi-ohm/1.json",
+     "sha256": "e78052b44c0835688a06065fdde18f1ee89954b49836686bb0e7afc436adb130"
+    },
+    {
+     "id": "puissance",
+     "version": 1,
+     "chemin": "cours/puissance/1.json",
+     "sha256": "ac4aedb90a09f797665d3a6913f3ed4026561179bfe764b43afcd2a49954b8e2"
+    },
+    {
+     "id": "energie",
+     "version": 1,
+     "chemin": "cours/energie/1.json",
+     "sha256": "587cea8f3d939999891a49e20c80908431deca684f925e9eba9a54ba33ba31be"
+    },
+    {
+     "id": "lois-kirchhoff",
+     "version": 1,
+     "chemin": "cours/lois-kirchhoff/1.json",
+     "sha256": "42b2083b4a99e1f15b49e74c2ed030bb8d10589704a4efcd6397981c19a805e1"
+    }
+   ]
+  },
+  {
+   "id": "led",
+   "nom": "Premier composant : la LED",
+   "lecons": [
+    {
+     "id": "principe-led",
+     "version": 1,
+     "chemin": "cours/principe-led/1.json",
+     "sha256": "9ec3a32a7a55b975134238310763e22c5afb3ccc1832e5092cc18e496a064085"
+    },
+    {
+     "id": "anode-cathode",
+     "version": 1,
+     "chemin": "cours/anode-cathode/1.json",
+     "sha256": "e3a82e570a5f0c29e0bf81bf2a2e20dfa70dd67c912b54be1e0045573dcc9e23"
+    },
+    {
+     "id": "polarite-led",
+     "version": 1,
+     "chemin": "cours/polarite-led/1.json",
+     "sha256": "29b5c3ff545ae1a51bcc7d84049d65ab1a467a07a3426a358ec4a09a8f7b5cd6"
+    },
+    {
+     "id": "resistance-limitation",
+     "version": 1,
+     "chemin": "cours/resistance-limitation/1.json",
+     "sha256": "8316dd9bc3cc73f2fda310cac42d8160e821956673415dfaa3e2f931312dce32"
+    },
+    {
+     "id": "calcul-resistance-led",
+     "version": 1,
+     "chemin": "cours/calcul-resistance-led/1.json",
+     "sha256": "64d5107f1e4664a5e663429b2111990992573aa1067c4f89d86ef0b9fe92a6d7"
+    }
+   ]
+  },
+  {
+   "id": "plus",
+   "nom": "Aller plus loin",
+   "lecons": [
+    {
+     "id": "leds-serie-parallele",
+     "version": 1,
+     "chemin": "cours/leds-serie-parallele/1.json",
+     "sha256": "ff8a4efbb1f9d9e367eaa28f57957b0ca4e569c1e95752db93b6c1a869c116bb"
+    },
+    {
+     "id": "led-rgb",
+     "version": 1,
+     "chemin": "cours/led-rgb/1.json",
+     "sha256": "acef5628e68a456a8b6b826238de76b631172829a60fbee8e818373f76f16086"
+    }
+   ]
+  },
+  {
+   "id": "arduino",
+   "nom": "Arduino, capteurs et actionneurs",
+   "lecons": [
+    {
+     "id": "bases-arduino",
+     "version": 1,
+     "chemin": "cours/bases-arduino/1.json",
+     "sha256": "8cfed49140c25375f0dcfbfc4d63bdb93444173a5ce57d518d1190e0047305da"
+    },
+    {
+     "id": "capteurs",
+     "version": 1,
+     "chemin": "cours/capteurs/1.json",
+     "sha256": "3662edd023b90e73cceb8ba8dfcca036c87425bd01fb3a7155c5814499c8a6ec"
+    },
+    {
+     "id": "actionneurs",
+     "version": 1,
+     "chemin": "cours/actionneurs/1.json",
+     "sha256": "31d5b41576f6d9040df283d8c7c4064740516699f92e8cb109899f3baf082f75"
+    }
+   ]
+  }
+ ]
+}
