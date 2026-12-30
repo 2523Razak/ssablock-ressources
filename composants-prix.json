@@ -1,0 +1,14 @@
+{
+  "dht11": {
+    "version": "1.0.0",
+    "sha256": "214822319ebb131324bb2d73be1d5d6a7fc02aa15c1244bb0048c37743248ff7",
+    "permanent": 0,
+    "temporaire": 0
+  },
+  "mpu6050": {
+    "version": "1.0.0",
+    "sha256": "607fce18d9859ed0ba20fadd3a78f4be902419dcd093b8870d4219e15687da51",
+    "permanent": 100,
+    "temporaire": 20
+  }
+}
